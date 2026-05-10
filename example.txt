@@ -1,0 +1,4 @@
+name = "ram"
+age = 40
+add = "kalani nagar"
+print(" name is {} , age is {} and add is {}". format(name, age, add))
